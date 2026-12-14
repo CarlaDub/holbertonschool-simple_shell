@@ -1,0 +1,48 @@
+.TH SIMPLE_SHELL 1 "December 2026" "1.0" "User Commands"
+.SH NAME
+hsh \- simple UNIX command interpreter
+.SH SYNOPSIS
+.B ./hsh
+.SH DESCRIPTION
+Simple Shell is a command-line interpreter written in C
+as part of a Holberton School project.
+.SH INTERACTIVE MODE
+The shell displays a prompt and reads commands from
+standard input.
+.SH NON-INTERACTIVE MODE
+The shell reads commands from standard input without
+displaying a prompt.
+.SH BUILT-IN COMMANDS
+.TP
+.B exit
+Terminates the shell.
+.TP
+.B env
+Displays the environment variables.
+.SH EXAMPLES
+Start the shell:
+.PP
+.B ./hsh
+.PP
+Display environment variables:
+.PP
+.B env
+.PP
+Exit the shell:
+.PP
+.B exit
+.SH MEMORY MANAGEMENT
+Dynamically allocated memory is released after processing
+each command.
+.SH STATUS
+This manual is provisional.
+External command execution and full shell integration
+are pending.
+.SH AUTHORS
+Carla Dubreuil and Sylvain Rouquette.
+.SH SEE ALSO
+.BR sh (1),
+.BR bash (1),
+.BR getline (3),
+.BR strtok (3),
+.BR free (3)
